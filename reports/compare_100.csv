@@ -1,0 +1,9 @@
+question,gold,mode,answer,correct,time_s
+What was total income in FY2024–25?,4,rag,(I),0,12.086
+What was total income in FY2024–25?,4,rag_rr,(I),0,11.386
+What was Net Interest Income (NII) in FY2023–24?,3,rag,financial system,0,11.908
+What was Net Interest Income (NII) in FY2023–24?,3,rag_rr,financial system,0,10.954
+What was the Cost-to-Income ratio in FY2023–24?,3,rag,4,0,11.484
+What was the Cost-to-Income ratio in FY2023–24?,3,rag_rr,4,0,13.471
+"What was the time deposits amount as on March 31, 2024?",6,rag,"235,000",0,10.132
+"What was the time deposits amount as on March 31, 2024?",6,rag_rr,"235,000",0,10.632
